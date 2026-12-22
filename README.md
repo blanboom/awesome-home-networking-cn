@@ -655,6 +655,7 @@ OpenWrt 使用 opkg 包管理系统，支持通过安装软件来扩展功能。
 RouterOS 功能强大，但入门门槛较高，需要经过专门的学习才能熟练操作。
 
 - [RouterOS 官网](https://mikrotik.com/software)
+- [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — 社区开发的开源工具，可用导出的 RouterOS 配置离线测试防火墙规则，例如检查访客网络能否访问路由器的管理端口。
 
 ### pfSence/OPNSense
 
