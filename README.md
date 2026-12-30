@@ -889,9 +889,10 @@ Captive Portal 提供了一个网页认证页面，在网页中输入密码，�
 
 Captive Portal 功能常见于商用和企业级设备，家用路由器支持此功能的不多。对于 OpenWrt 等开源系统，可使用 WiFiDog 等工具实现 Captive Portal。
 
-- [WiFiDog](http://dev.wifidog.org/)
+- WiFiDog（原官网 `dev.wifidog.org` 已失效）
   - [OpenWrt Project: WiFiDog captive portal](https://openwrt.org/docs/guide-user/services/captive-portal/wireless.hotspot.wifidog)
 - [UniFi - Guest Network, Guest Portal, and Hotspot System – Ubiquiti Networks Support and Help Center](https://help.ubnt.com/hc/en-us/articles/115000166827-UniFi-Guest-Network-Guest-Portal-and-Hotspot-System)
+- [MikroTik Hotspot Captive Portal Customization Guide](https://mikroradius.com/blog/mikrotik-hotspot-customization-login-pages-walled-garden-vouchers-social-login)<br>MikroTik RouterOS 配置与定制 Captive Portal（登录页、Walled Garden 与 Voucher）的参考教程
 
 ### 内网穿透
 
